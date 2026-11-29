@@ -1510,6 +1510,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: '::'
   fuelPickupAudio: {fileID: 8300000, guid: fbd9c5bf252a6c14b9bb3a84dba2510c, type: 3}
   coinPickupAudio: {fileID: 8300000, guid: 4286836a473df634692d7fc2988b47bd, type: 3}
+  repairKitPickupAudio: {fileID: 0}
   crashAudio: {fileID: 8300000, guid: 4c9f9d63f11fa4d4ca1c537cd058256d, type: 3}
   LandedSuccessfulyAudio: {fileID: 8300000, guid: 6d68f74438f613b45b2181d4e917474c, type: 3}
 --- !u!4 &1836080208

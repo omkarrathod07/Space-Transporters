@@ -21,6 +21,7 @@ public class Lander : MonoBehaviour
     public event EventHandler onBeforeForce;
     public event EventHandler onCoinPickup;
     public event EventHandler onFuelPickup;
+    public event EventHandler onRepairKitPickup;
     public event EventHandler<onLandedEventArgs> onLanded;
     public event EventHandler<onStateChangedEventArgs> onStateChanged;
     public static Lander Instance { get; private set; }
@@ -197,6 +198,16 @@ public class Lander : MonoBehaviour
         {
             onCoinPickup.Invoke(this, EventArgs.Empty);
             coinPickup.SelfDestroy();
+        }
+        if(collision2d.gameObject.TryGetComponent(out RepairKitPickup repairKitPickup))
+        {
+            onRepairKitPickup.Invoke(this, EventArgs.Empty);
+            health = health + repairKitPickup.GetRepairValue();
+            if (health >= 10)
+            {
+                health = 10;
+            }
+            repairKitPickup.SelfDestroy();
         }
     }
     public float GetFuel()
