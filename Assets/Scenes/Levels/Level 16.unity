@@ -844,6 +844,68 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &860972332
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1222606526}
+    m_Modifications:
+    - target: {fileID: 556558793503310038, guid: 0c28397b4146869459607e8bd3e9a835, type: 3}
+      propertyPath: m_Name
+      value: RepairKit
+      objectReference: {fileID: 0}
+    - target: {fileID: 2623003143862718906, guid: 0c28397b4146869459607e8bd3e9a835, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -5.534679
+      objectReference: {fileID: 0}
+    - target: {fileID: 2623003143862718906, guid: 0c28397b4146869459607e8bd3e9a835, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -4.4269915
+      objectReference: {fileID: 0}
+    - target: {fileID: 2623003143862718906, guid: 0c28397b4146869459607e8bd3e9a835, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2623003143862718906, guid: 0c28397b4146869459607e8bd3e9a835, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2623003143862718906, guid: 0c28397b4146869459607e8bd3e9a835, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2623003143862718906, guid: 0c28397b4146869459607e8bd3e9a835, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2623003143862718906, guid: 0c28397b4146869459607e8bd3e9a835, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2623003143862718906, guid: 0c28397b4146869459607e8bd3e9a835, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2623003143862718906, guid: 0c28397b4146869459607e8bd3e9a835, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2623003143862718906, guid: 0c28397b4146869459607e8bd3e9a835, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 0c28397b4146869459607e8bd3e9a835, type: 3}
+--- !u!4 &860972333 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 2623003143862718906, guid: 0c28397b4146869459607e8bd3e9a835, type: 3}
+  m_PrefabInstance: {fileID: 860972332}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1043688297
 GameObject:
   m_ObjectHideFlags: 0
@@ -1775,6 +1837,7 @@ Transform:
   - {fileID: 274349367}
   - {fileID: 1897097530}
   - {fileID: 1860843689}
+  - {fileID: 860972333}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1245504078
@@ -2476,6 +2539,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: '::'
   fuelPickupAudio: {fileID: 8300000, guid: fbd9c5bf252a6c14b9bb3a84dba2510c, type: 3}
   coinPickupAudio: {fileID: 8300000, guid: 4286836a473df634692d7fc2988b47bd, type: 3}
+  repairKitPickupAudio: {fileID: 0}
   crashAudio: {fileID: 8300000, guid: 4c9f9d63f11fa4d4ca1c537cd058256d, type: 3}
   LandedSuccessfulyAudio: {fileID: 8300000, guid: 6d68f74438f613b45b2181d4e917474c, type: 3}
 --- !u!4 &1836080208
@@ -2826,11 +2890,11 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 270527314877537024, guid: f7010bb3a5a5d4c4aad2e2971a99d04b, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -5.39
+      value: -12.762753
       objectReference: {fileID: 0}
     - target: {fileID: 270527314877537024, guid: f7010bb3a5a5d4c4aad2e2971a99d04b, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -4.26
+      value: -21.463095
       objectReference: {fileID: 0}
     - target: {fileID: 270527314877537024, guid: f7010bb3a5a5d4c4aad2e2971a99d04b, type: 3}
       propertyPath: m_LocalPosition.z
